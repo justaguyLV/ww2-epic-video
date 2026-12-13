@@ -1,0 +1,25 @@
+name: Render video
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libraqm0 libfribidi0 libharfbuzz0b
+          pip install -q -r requirements.txt
+          python -c "from PIL import features; assert features.check('raqm'); print('raqm OK')"
+          ls images | wc -l
+      - run: python src/build.py --out out/ww2_epic.mp4
+      - env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="video-$(date +%Y%m%d-%H%M%S)"
+          gh release create "$TAG" out/ww2_epic.mp4 --title "الحرب العالمية الثانية - ملحمة ($TAG)" \
+            --notes "فيديو مولّد آليا: رسومات AI + تعليق صوتي + موسيقى مولّدة + مونتاج سينمائي."
