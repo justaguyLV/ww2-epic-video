@@ -1,0 +1,50 @@
+## ffmpeg
+acompressor adeclick aecho afir anlmdn arnndn crystalizer anoisesrc ass colorbalance curves lut3d noise subtitles vignette xfade zoompan 
+## nproc
+4
+               total        used        free      shared  buff/cache   available
+Mem:              15           0          13           0           1          14
+## pollinations
+http=503 size=338 type=application/json; charset=utf-8
+probe/sample.jpg: JSON text data
+## reachability
+https://commons.wikimedia.org/w/api.php 200
+https://archive.org/advancedsearch.php 200
+https://upload.wikimedia.org 301
+https://huggingface.co 200
+https://incompetech.com 200
+https://en.wikipedia.org/api/rest_v1/page/summary/World_War_II 200
+## arabic voices
+ar-DZ-AminaNeural Female
+ar-DZ-IsmaelNeural Male
+ar-BH-AliNeural Male
+ar-BH-LailaNeural Female
+ar-EG-SalmaNeural Female
+ar-EG-ShakirNeural Male
+ar-IQ-BasselNeural Male
+ar-IQ-RanaNeural Female
+ar-JO-SanaNeural Female
+ar-JO-TaimNeural Male
+ar-KW-FahedNeural Male
+ar-KW-NouraNeural Female
+ar-LB-LaylaNeural Female
+ar-LB-RamiNeural Male
+ar-LY-ImanNeural Female
+ar-LY-OmarNeural Male
+ar-MA-JamalNeural Male
+ar-MA-MounaNeural Female
+ar-OM-AbdullahNeural Male
+ar-OM-AyshaNeural Female
+ar-QA-AmalNeural Female
+ar-QA-MoazNeural Male
+ar-SA-HamedNeural Male
+ar-SA-ZariyahNeural Female
+ar-SY-AmanyNeural Female
+ar-SY-LaithNeural Male
+ar-TN-HediNeural Male
+ar-TN-ReemNeural Female
+ar-AE-FatimaNeural Female
+ar-AE-HamdanNeural Male
+ar-YE-MaryamNeural Female
+ar-YE-SalehNeural Male
+tts OK with pitch
