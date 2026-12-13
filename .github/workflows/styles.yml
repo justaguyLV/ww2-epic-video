@@ -17,8 +17,8 @@ jobs:
       - run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q diffusers transformers accelerate safetensors pillow
-      - run: mkdir -p styles && python tools/gen_style.py ${{ matrix.style }}
+      - run: mkdir -p probe && python tools/styles.py ${{ matrix.style }}
       - run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
-          git add styles; git commit -m "style ${{ matrix.style }}"
-          for i in 1 2 3 4 5; do git pull -q --rebase && git push && break; sleep $((RANDOM % 6 + 2)); done
+          git add probe; git commit -m "style ${{ matrix.style }}" || true
+          for i in 1 2 3 4 5 6; do git pull -q --rebase && git push && break; sleep $((RANDOM % 6 + 2)); done
