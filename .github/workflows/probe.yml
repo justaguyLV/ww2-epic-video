@@ -1,0 +1,51 @@
+name: Probe tools
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Install
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libraqm0 fonts-noto-core
+          pip install -q edge-tts pillow requests
+      - name: Probe
+        run: |
+          mkdir -p probe
+          {
+            echo "## ffmpeg"; ffmpeg -hide_banner -filters 2>/dev/null | grep -E " (zoompan|xfade|subtitles|ass|afir|aecho|acompressor|vignette|noise|curves|colorbalance|lut3d) " | awk '{print $2}' | tr '\n' ' '; echo
+            echo "## nproc"; nproc; free -g | head -2
+            echo "## pollinations"
+            curl -sS -m 120 -L -o probe/sample.jpg -w "http=%{http_code} size=%{size_download} type=%{content_type}\n" \
+              "https://image.pollinations.ai/prompt/epic%20cinematic%20oil%20painting%20of%20soldiers%20storming%20a%20beach%20at%20dawn%2C%20Normandy%201944%2C%20dramatic%20lighting%2C%20smoke%2C%20highly%20detailed?width=1280&height=720&model=flux&nologo=true&seed=7" || echo "pollinations FAILED"
+            file probe/sample.jpg
+            echo "## reachability"
+            for u in https://commons.wikimedia.org/w/api.php https://archive.org/advancedsearch.php https://upload.wikimedia.org https://huggingface.co https://incompetech.com https://en.wikipedia.org/api/rest_v1/page/summary/World_War_II; do
+              curl -sS -m 20 -o /dev/null -w "$u %{http_code}\n" "$u" || echo "$u FAIL"
+            done
+          } > probe/results.txt 2>&1
+          python - >> probe/results.txt 2>&1 <<'PY'
+          import asyncio, edge_tts
+          async def main():
+              vs = await edge_tts.list_voices()
+              ar = [v for v in vs if v["Locale"].startswith("ar-")]
+              print("## arabic voices")
+              for v in ar: print(v["ShortName"], v["Gender"])
+              out = "probe/voice.mp3"
+              try:
+                  await edge_tts.Communicate("في الأول من سبتمبر عام ألف وتسعمئة وتسعة وثلاثين، اشتعلت أعظم حرب عرفها التاريخ.", "ar-SA-HamedNeural", rate="-8%", pitch="-10Hz").save(out)
+                  print("tts OK with pitch")
+              except Exception as e:
+                  print("tts FAIL", e)
+          asyncio.run(main())
+          PY
+      - name: Commit results
+        run: |
+          git config user.name "probe-bot"; git config user.email "bot@users.noreply.github.com"
+          git add probe; git commit -m "probe results" ; git push
