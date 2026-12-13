@@ -1,14 +1,16 @@
-import sys, time, torch
+import time, torch
 from diffusers import AutoPipelineForText2Image
-STYLES = {
- "oil":    "epic cinematic dark oil painting, muted earthy colors, dramatic backlight, painterly brush strokes, concept art",
- "comic":  "graphic novel comic book illustration, bold black ink lines, halftone shading, dramatic saturated colors, dynamic composition",
- "film":   "photorealistic cinematic film still, 35mm lens, shallow depth of field, heavy film grain, desaturated teal and orange grade",
- "poster": "vintage 1940s propaganda poster illustration, bold flat colors, limited palette, screen print texture, heroic composition",
-}
-name = sys.argv[1]
-scene = "Allied soldiers storming Omaha Beach at dawn, D-Day 1944, smoke and explosions, wide shot"
 pipe = AutoPipelineForText2Image.from_pretrained("stabilityai/sdxl-turbo", torch_dtype=torch.float32)
-t = time.time()
-im = pipe(prompt=f"{scene}, {STYLES[name]}", num_inference_steps=4, guidance_scale=0.0, width=1024, height=576).images[0]
-im.save(f"probe/style_{name}.jpg", quality=92); print(name, int(time.time()-t), "s")
+scene = "Allied soldiers storming a beach at dawn, D-Day 1944, smoke and explosions, ships on the horizon"
+styles = {
+ "1_oil_painting": "epic cinematic oil painting, dramatic backlight, muted earthy colors, highly detailed concept art, " ,
+ "2_comic": "bold graphic novel comic book art, thick ink outlines, halftone shading, dynamic composition, limited color palette, ",
+ "3_film_still": "photorealistic cinematic film still, 35mm, anamorphic lens, film grain, teal and orange color grade, shallow depth of field, ",
+ "4_propaganda_poster": "vintage 1940s propaganda poster illustration, flat bold shapes, screen print texture, red and cream palette, heroic composition, ",
+}
+for name, st in styles.items():
+    t = time.time()
+    im = pipe(prompt=st + scene, num_inference_steps=4, guidance_scale=0.0, width=1024, height=576,
+              generator=torch.Generator().manual_seed(11)).images[0]
+    im.save(f"samples/{name}.jpg", quality=93)
+    print(name, int(time.time() - t), "s", flush=True)
