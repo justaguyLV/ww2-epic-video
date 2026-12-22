@@ -430,7 +430,7 @@ def scene_frame(sc, lt, fidx, vig, noise, is_last):
     for lay, (a, b) in zip(sc["subs"], sc["sent_t"]):
         if a - 0.05 <= lt <= b + 0.35:
             fa = smooth((lt - (a - 0.05)) / 0.2) * (1 - smooth((lt - (b + 0.1)) / 0.25))
-            paste_layer(canvas, lay, H - BAR - lay.height + 26, fa)
+            paste_layer(canvas, lay, H - BAR - lay.height + 6, fa)
     # flash / fades
     if sc["flash"] and lt < 0.9:
         wv = 0.85 * math.exp(-lt * 5.5)
