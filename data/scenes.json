@@ -1,94 +1,238 @@
 [
- {"id":"prelude","date":"1919 - 1938","title":"ما قبل العاصفة","intensity":0.35,"shake":0,"flash":false,"sat":0.8,
-  "sentences":["بعد الحرب العالمية الأولى، خرج العالم منهكاً، يحمل جراحه وأحقاده.",
+ {
+  "id": "prelude",
+  "date": "1919 - 1938",
+  "title": "ما قبل العاصفة",
+  "intensity": 0.35,
+  "shake": 0,
+  "flash": false,
+  "sat": 0.8,
+  "sentences": [
+   "بعد الحرب العالمية الأولى، خرج العالم منهكاً، يحمل جراحه وأحقاده.",
    "وجاءت الأزمة الاقتصادية الكبرى لتسحق الملايين، فصعدت في أوروبا وآسيا قوى تحلم بالتوسع والسيطرة.",
    "في ألمانيا وصل هتلر إلى السلطة عام 1933، وفي إيطاليا حكم موسوليني، وفي اليابان اندفع العسكر نحو غزو الصين.",
-   "كان العالم يمشي نحو الهاوية، والنار تنتظر شرارة واحدة."],
-  "prompts":["exhausted soldiers returning home through a ruined European town, 1919, grey sky, somber mood",
+   "كان العالم يمشي نحو الهاوية، والنار تنتظر شرارة واحدة."
+  ],
+  "prompts": [
+   "exhausted soldiers returning home through a ruined European town, 1919, grey sky, somber mood",
    "long bread line of unemployed men in the rain, 1930s city street, desaturated, dramatic",
-   "huge night rally with searchlights and red banners, dictator silhouette on a podium, ominous, 1930s"]},
- {"id":"poland","date":"1 سبتمبر 1939","title":"الشرارة","intensity":0.8,"shake":6,"flash":true,"sat":0.9,
-  "sentences":["في الأول من سبتمبر عام 1939، عبرت الجيوش الألمانية حدود بولندا فجراً.",
+   "huge torchlit night rally in a stadium with searchlight beams, enormous dark banners, vast crowd, a dictator silhouette on a podium, ominous, 1930s Germany"
+  ]
+ },
+ {
+  "id": "poland",
+  "date": "1 سبتمبر 1939",
+  "title": "الشرارة",
+  "intensity": 0.8,
+  "shake": 6,
+  "flash": true,
+  "sat": 0.9,
+  "sentences": [
+   "في الأول من سبتمبر عام 1939، عبرت الجيوش الألمانية حدود بولندا فجراً.",
    "دبابات وطائرات وقوات تتقدم بسرعة لم يعرفها التاريخ، فيما سُمّي الحرب الخاطفة.",
    "وبعد يومين أعلنت بريطانيا وفرنسا الحرب على ألمانيا، ومن الشرق دخل الجيش السوفيتي بولندا في السابع عشر من سبتمبر.",
-   "هكذا اشتعلت أعظم حرب عرفتها البشرية."],
-  "prompts":["German tanks crossing a border field at dawn, dive bombers overhead, 1939, smoke on the horizon",
+   "هكذا اشتعلت أعظم حرب عرفتها البشرية."
+  ],
+  "prompts": [
+   "German tanks crossing a border field at dawn, dive bombers overhead, 1939, smoke on the horizon",
    "formation of bomber planes over a burning Polish village, red sky, dramatic",
-   "defenders in muddy trenches under air attack, smoke and fire, 1939 Poland"]},
- {"id":"france_britain","date":"1940","title":"سقوط فرنسا ومعركة بريطانيا","intensity":0.8,"shake":4,"flash":false,"sat":0.85,
-  "sentences":["في مايو 1940 اجتاحت ألمانيا فرنسا، وفي أسابيع قليلة سقطت باريس.",
+   "defenders in muddy trenches under air attack, smoke and fire, 1939 Poland"
+  ]
+ },
+ {
+  "id": "france_britain",
+  "date": "1940",
+  "title": "سقوط فرنسا ومعركة بريطانيا",
+  "intensity": 0.8,
+  "shake": 4,
+  "flash": false,
+  "sat": 0.85,
+  "sentences": [
+   "في مايو 1940 اجتاحت ألمانيا فرنسا، وفي أسابيع قليلة سقطت باريس.",
    "وحوصر مئات الآلاف من الجنود في دنكرك، فأنقذتهم مئات السفن الصغيرة في عملية إجلاء أسطورية.",
    "وبقيت بريطانيا وحدها، فحلّقت طائرات سلاحها الجوي في سماء لندن، ووقف تشرشل يعلن أنهم لن يستسلموا أبداً.",
-   "وانتصر الطيارون القلائل في معركة بريطانيا، فتحطمت خطة هتلر لغزو الجزيرة."],
-  "prompts":["Dunkirk beach, long lines of soldiers waiting at the water, small boats on the sea, black smoke",
+   "وانتصر الطيارون القلائل في معركة بريطانيا، فتحطمت خطة هتلر لغزو الجزيرة."
+  ],
+  "prompts": [
+   "Dunkirk beach, long lines of soldiers waiting at the water, small boats on the sea, black smoke",
    "Spitfire fighter planes dogfight over the English coast, white contrails in dramatic clouds",
-   "London during the Blitz at night, fires and searchlights, St Paul's Cathedral silhouette"]},
- {"id":"barbarossa","date":"22 يونيو 1941","title":"عملية بارباروسا","intensity":0.85,"shake":6,"flash":true,"sat":0.8,
-  "sentences":["في فجر الثاني والعشرين من يونيو 1941، أطلق هتلر عملية بارباروسا.",
+   "London during the Blitz at night, fires and searchlights, St Paul's Cathedral silhouette"
+  ]
+ },
+ {
+  "id": "barbarossa",
+  "date": "22 يونيو 1941",
+  "title": "عملية بارباروسا",
+  "intensity": 0.85,
+  "shake": 6,
+  "flash": true,
+  "sat": 0.8,
+  "sentences": [
+   "في فجر الثاني والعشرين من يونيو 1941، أطلق هتلر عملية بارباروسا.",
    "أكثر من ثلاثة ملايين جندي عبروا الحدود نحو الاتحاد السوفيتي، في أكبر غزو برّي شهده التاريخ.",
    "تقدمت الجيوش الألمانية مئات الكيلومترات، حتى وقفت على أبواب موسكو في شتاء قاسٍ لا يرحم.",
-   "لكن الشعب السوفيتي لم ينكسر، وبدأ الجليد يغيّر مجرى الحرب."],
-  "prompts":["endless column of tanks and soldiers across vast Russian plains at dawn, dust and fire",
+   "لكن الشعب السوفيتي لم ينكسر، وبدأ الجليد يغيّر مجرى الحرب."
+  ],
+  "prompts": [
+   "endless column of tanks and soldiers across vast Russian plains at dawn, dust and fire",
    "soldiers marching through a blizzard in a frozen forest, frost and breath, grim",
-   "Moscow in winter, Red Square and the Kremlin silhouette, defenders in white camouflage, snowstorm"]},
- {"id":"pearl_harbor","date":"7 ديسمبر 1941","title":"بيرل هاربر","intensity":0.75,"shake":6,"flash":true,"sat":0.9,
-  "sentences":["وفي السابع من ديسمبر 1941، هاجمت الطائرات اليابانية القاعدة الأمريكية في بيرل هاربر بهاواي.",
+   "Moscow in winter, Red Square and the Kremlin silhouette, defenders in white camouflage, snowstorm"
+  ]
+ },
+ {
+  "id": "pearl_harbor",
+  "date": "7 ديسمبر 1941",
+  "title": "بيرل هاربر",
+  "intensity": 0.75,
+  "shake": 6,
+  "flash": true,
+  "sat": 0.9,
+  "sentences": [
+   "وفي السابع من ديسمبر 1941، هاجمت الطائرات اليابانية القاعدة الأمريكية في بيرل هاربر بهاواي.",
    "غرقت البوارج واشتعل الأسطول في دقائق، فخرجت الولايات المتحدة من عزلتها ودخلت الحرب.",
-   "وبذلك صار الصراع حرباً عالمية حقيقية، من المحيط الهادئ إلى أوروبا وأفريقيا."],
-  "prompts":["Japanese carrier planes attacking a harbor at dawn, burning battleships, black smoke columns",
+   "وبذلك صار الصراع حرباً عالمية حقيقية، من المحيط الهادئ إلى أوروبا وأفريقيا."
+  ],
+  "prompts": [
+   "Japanese carrier planes attacking a harbor at dawn, burning battleships, black smoke columns",
    "sailors on the burning deck of a sinking battleship, fire and smoke, dramatic",
-   "aircraft carrier fleet sailing at sunrise across the Pacific, planes on deck, golden light"]},
- {"id":"turning","date":"1942 - 1943","title":"نقطة التحول","intensity":0.9,"shake":5,"flash":false,"sat":0.85,
-  "sentences":["ثم جاء عام 1942 ليقلب الموازين.",
+   "aircraft carrier fleet sailing at sunrise across the Pacific, planes on deck, golden light"
+  ]
+ },
+ {
+  "id": "turning",
+  "date": "1942 - 1943",
+  "title": "نقطة التحول",
+  "intensity": 0.9,
+  "shake": 5,
+  "flash": false,
+  "sat": 0.85,
+  "sentences": [
+   "ثم جاء عام 1942 ليقلب الموازين.",
    "في ميدواي دمّرت البحرية الأمريكية أربع حاملات طائرات يابانية، وفي العلمين أوقف الحلفاء تقدم رومل في شمال أفريقيا.",
    "أما في ستالينغراد فدارت أشرس معارك المدن، شارعاً بعد شارع، حتى استسلم الجيش الألماني السادس في فبراير 1943.",
-   "ومن هناك بدأ الزحف الطويل نحو برلين."],
-  "prompts":["dive bombers plunging toward a Japanese aircraft carrier, anti-aircraft fire bursts, Pacific battle",
+   "ومن هناك بدأ الزحف الطويل نحو برلين."
+  ],
+  "prompts": [
+   "dive bombers plunging toward a Japanese aircraft carrier, anti-aircraft fire bursts, Pacific battle",
    "tanks advancing through desert dust storm at El Alamein, artillery flashes, dusk",
-   "soldiers fighting through the ruined streets of Stalingrad, snow and rubble, burning buildings"]},
- {"id":"holocaust","date":"1933 - 1945","title":"الجانب المظلم","intensity":0.12,"shake":0,"flash":false,"sat":0.2,
-  "sentences":["وفي ظل المعارك، ارتُكبت واحدة من أبشع الجرائم في التاريخ.",
+   "soldiers fighting through the ruined streets of Stalingrad, snow and rubble, burning buildings"
+  ]
+ },
+ {
+  "id": "holocaust",
+  "date": "1933 - 1945",
+  "title": "الجانب المظلم",
+  "intensity": 0.12,
+  "shake": 0,
+  "flash": false,
+  "sat": 0.2,
+  "sentences": [
+   "وفي ظل المعارك، ارتُكبت واحدة من أبشع الجرائم في التاريخ.",
    "أقام النظام النازي معسكرات الاعتقال والإبادة، وقتل ستة ملايين يهودي، ومعهم ملايين آخرون من البشر.",
-   "لا نذكر ذلك لنتحمس، بل لنتذكر ثمن الكراهية حين تتحول إلى سياسة وسلاح."],
-  "prompts":["empty railway tracks leading into fog, barbed wire fence in the foreground, monochrome, somber",
+   "لا نذكر ذلك لنتحمس، بل لنتذكر ثمن الكراهية حين تتحول إلى سياسة وسلاح."
+  ],
+  "prompts": [
+   "empty railway tracks leading into fog, barbed wire fence in the foreground, monochrome, somber",
    "a single candle flame in the darkness beside barbed wire, memorial atmosphere, solemn, quiet",
-   "empty watchtower and fence in morning mist, abandoned camp, silence, grey tones"]},
- {"id":"kursk_italy","date":"1943","title":"الزحف","intensity":0.8,"shake":5,"flash":false,"sat":0.85,
-  "sentences":["في صيف 1943 دارت في كورسك أكبر معركة دبابات في التاريخ، وانتهت بهزيمة ألمانية لن تقوم لها قائمة بعدها.",
+   "empty watchtower and fence in morning mist, abandoned camp, silence, grey tones"
+  ]
+ },
+ {
+  "id": "kursk_italy",
+  "date": "1943",
+  "title": "الزحف",
+  "intensity": 0.8,
+  "shake": 5,
+  "flash": false,
+  "sat": 0.85,
+  "sentences": [
+   "في صيف 1943 دارت في كورسك أكبر معركة دبابات في التاريخ، وانتهت بهزيمة ألمانية لن تقوم لها قائمة بعدها.",
    "وفي الوقت نفسه نزل الحلفاء في صقلية، وانهار نظام موسوليني، وانفتح الجنوب الأوروبي أمام الحلفاء.",
-   "وفي السماء كانت أساطيل القاذفات تمطر المدن الصناعية، وتخنق آلة الحرب الألمانية."],
-  "prompts":["massive tank battle on a wide plain, dust, fire and smoke, hundreds of tanks clashing, Kursk 1943",
-   "Allied landing craft arriving on a Sicilian beach at dawn, soldiers wading ashore, ships behind",
-   "huge formation of heavy bombers with contrails above the clouds at sunset, flak bursts"]},
- {"id":"dday","date":"6 يونيو 1944","title":"يوم الإنزال","intensity":1.0,"shake":8,"flash":true,"sat":0.9,
-  "sentences":["وفي السادس من يونيو 1944 جاء اليوم الأطول.",
+   "وفي السماء كانت أساطيل القاذفات تمطر المدن الصناعية، وتخنق آلة الحرب الألمانية."
+  ],
+  "prompts": [
+   "massive tank battle on a wide plain, dust, fire and smoke, hundreds of tanks clashing, Kursk 1943",
+   "soldiers hanging under open round white parachutes descending over dark fields at night, tracer fire streaking across the sky, transport planes above",
+   "huge formation of heavy bombers with contrails above the clouds at sunset, flak bursts"
+  ]
+ },
+ {
+  "id": "dday",
+  "date": "6 يونيو 1944",
+  "title": "يوم الإنزال",
+  "intensity": 1.0,
+  "shake": 8,
+  "flash": true,
+  "sat": 0.9,
+  "sentences": [
+   "وفي السادس من يونيو 1944 جاء اليوم الأطول.",
    "آلاف السفن وآلاف الطائرات، وأكثر من مئة وخمسين ألف جندي على شواطئ نورماندي، في أكبر عملية إنزال بحري في التاريخ.",
    "سقط الآلاف على الرمال، لكن الشواطئ سقطت، وبدأ تحرير أوروبا الغربية.",
-   "وبعد شهرين دخل الحلفاء باريس محررة."],
-  "prompts":["Allied soldiers storming Omaha Beach at dawn, D-Day 1944, smoke and explosions, ships on the horizon",
+   "وبعد شهرين دخل الحلفاء باريس محررة."
+  ],
+  "prompts": [
+   "Allied soldiers storming Omaha Beach at dawn, D-Day 1944, smoke and explosions, ships on the horizon",
    "paratroopers jumping from transport planes at night over fields, anti-aircraft tracer fire",
-   "liberation of Paris 1944, crowds celebrating on the Champs-Elysees with Allied tanks, flags, joy"]},
- {"id":"berlin","date":"1945","title":"سقوط برلين","intensity":0.85,"shake":5,"flash":false,"sat":0.85,
-  "sentences":["وفي مطلع 1945 كانت الجيوش السوفيتية تتقدم من الشرق، والحلفاء من الغرب.",
+   "liberation of Paris 1944, crowds celebrating on the Champs-Elysees with Allied tanks, flags, joy"
+  ]
+ },
+ {
+  "id": "berlin",
+  "date": "1945",
+  "title": "سقوط برلين",
+  "intensity": 0.85,
+  "shake": 5,
+  "flash": false,
+  "sat": 0.85,
+  "sentences": [
+   "وفي مطلع 1945 كانت الجيوش السوفيتية تتقدم من الشرق، والحلفاء من الغرب.",
    "حوصرت برلين وتحولت إلى ركام، وانتحر هتلر في الثلاثين من أبريل.",
-   "وفي الثامن من مايو 1945 استسلمت ألمانيا، وعمّ الفرح شوارع العالم، وانتهت الحرب في أوروبا."],
-  "prompts":["soldiers raising a flag on the rooftop of a ruined building in Berlin, smoke and fire, 1945, dramatic sky",
+   "وفي الثامن من مايو 1945 استسلمت ألمانيا، وعمّ الفرح شوارع العالم، وانتهت الحرب في أوروبا."
+  ],
+  "prompts": [
+   "Soviet soldiers raising a red flag on the rooftop of a ruined Reichstag building, smoke and fire, Berlin 1945, dramatic sky",
    "artillery barrage over a destroyed city at night, rubble and burning streets, Berlin 1945",
-   "enormous crowds celebrating victory in a London street, flags and confetti, VE Day 1945, joyful"]},
- {"id":"pacific_end","date":"أغسطس 1945","title":"نهاية الحرب","intensity":0.5,"shake":4,"flash":false,"sat":0.7,
-  "sentences":["لكن النار لم تنطفئ في الشرق بعد.",
+   "enormous crowds celebrating victory in a London street, flags and confetti, VE Day 1945, joyful"
+  ]
+ },
+ {
+  "id": "pacific_end",
+  "date": "أغسطس 1945",
+  "title": "نهاية الحرب",
+  "intensity": 0.5,
+  "shake": 4,
+  "flash": false,
+  "sat": 0.7,
+  "sentences": [
+   "لكن النار لم تنطفئ في الشرق بعد.",
    "بعد معارك دامية في إيو جيما وأوكيناوا، ألقت الولايات المتحدة قنبلتين ذريتين على هيروشيما وناغازاكي في أغسطس 1945.",
    "وأعلنت اليابان استسلامها، ووُقّعت الوثيقة على متن البارجة ميزوري في الثاني من سبتمبر.",
-   "وبدأ عصر جديد، يحمل في يده سلاحاً قادراً على إنهاء كل شيء."],
-  "prompts":["marines raising a flag on a smoky volcanic hilltop, silhouettes against the sky, Iwo Jima",
+   "وبدأ عصر جديد، يحمل في يده سلاحاً قادراً على إنهاء كل شيء."
+  ],
+  "prompts": [
+   "marines raising a flag on a smoky volcanic hilltop, silhouettes against the sky, Iwo Jima",
    "a giant mushroom cloud rising over a distant coast seen from the sea, somber, ominous sky",
-   "officers signing surrender documents on the deck of a battleship, crowd of sailors, 1945"]},
- {"id":"aftermath","date":"1945 وما بعدها","title":"الحصيلة","intensity":0.45,"shake":0,"flash":false,"sat":0.8,
-  "sentences":["انتهت الحرب بعد ست سنوات، وخلّفت ما بين سبعين وخمسة وثمانين مليون قتيل، ومدناً مدمّرة وعالماً تغيّر إلى الأبد.",
+   "officers signing surrender documents on the deck of a battleship, crowd of sailors, 1945"
+  ]
+ },
+ {
+  "id": "aftermath",
+  "date": "1945 وما بعدها",
+  "title": "الحصيلة",
+  "intensity": 0.45,
+  "shake": 0,
+  "flash": false,
+  "sat": 0.8,
+  "sentences": [
+   "انتهت الحرب بعد ست سنوات، وخلّفت ما بين سبعين وخمسة وثمانين مليون قتيل، ومدناً مدمّرة وعالماً تغيّر إلى الأبد.",
    "وُلدت الأمم المتحدة على أمل ألا تتكرر المأساة، وانقسم العالم إلى معسكرين، وبدأت الحرب الباردة.",
    "هذه كانت الحرب العالمية الثانية: ملحمة من الشجاعة والتضحية، ودرس لا يُنسى في ثمن الحرب.",
-   "فتذكّروا من سقطوا، وحافظوا على السلام."],
-  "prompts":["vast war cemetery with endless rows of white crosses at sunset, golden light, wide shot, solemn",
+   "فتذكّروا من سقطوا، وحافظوا على السلام."
+  ],
+  "prompts": [
+   "vast war cemetery with endless rows of white crosses at sunset, golden light, wide shot, solemn",
    "tired soldiers walking home along a road past rubble toward the sunrise, hopeful, warm light",
-   "a white dove flying above a ruined city at sunrise, hope, soft golden light"]}
+   "a white dove flying above a ruined city at sunrise, hope, soft golden light"
+  ]
+ }
 ]
